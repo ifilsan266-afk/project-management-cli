@@ -1,0 +1,20 @@
+[
+    {
+        "username": "alice",
+        "projects": [
+            {
+                "name": "Website",
+                "tasks": [
+                    {
+                        "title": "Build homepage",
+                        "completed": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "username": "john",
+        "projects": []
+    }
+]
